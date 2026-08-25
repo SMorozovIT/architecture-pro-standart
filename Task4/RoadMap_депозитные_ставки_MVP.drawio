@@ -1,0 +1,76 @@
+<mxfile host="Electron" agent="Codex">
+  <diagram id="roadmap-rates-two-quarters-aligned" name="Roadmap">
+    <mxGraphModel dx="1851" dy="1112" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=24;fontStyle=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" value="RoadMap: крупные задачи для кол-центров на 2 квартала" vertex="1">
+          <mxGeometry height="45" width="1280" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-system" parent="1" style="shape=rect;fillColor=#e0e0e0;strokeColor=#666666;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Система / направление" vertex="1">
+          <mxGeometry height="70" width="250" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="h-q1" parent="1" style="shape=rect;fillColor=#f5f5f5;strokeColor=#666666;fontSize=20;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Q1" vertex="1">
+          <mxGeometry height="70" width="680" x="290" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="h-q2" parent="1" style="shape=rect;fillColor=#f5f5f5;strokeColor=#666666;fontSize=20;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Q2" vertex="1">
+          <mxGeometry height="70" width="680" x="970" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-abs" parent="1" style="shape=rect;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="АБС" vertex="1">
+          <mxGeometry height="135" width="250" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="abs-q1" parent="1" style="shape=rect;fillColor=#fdeeee;strokeColor=#b85450;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Доработать централизованное ведение депозитных ставок&lt;div&gt;2. Добавить версионирование ставок и дату действия&lt;/div&gt;&lt;div&gt;4. Настроить роли для депозитного и кредитного бэк-офиса&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="680" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="abs-q2" parent="1" style="shape=rect;fillColor=#fdeeee;strokeColor=#b85450;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="3. Реализовать публикацию ставок во внешний интеграционный контур" vertex="1">
+          <mxGeometry height="135" width="680" x="970" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-rate" parent="1" style="shape=rect;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Сервис публикации ставок" vertex="1">
+          <mxGeometry height="155" width="250" x="40" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="rate-q1" parent="1" style="shape=rect;fillColor=#fff8e6;strokeColor=#d6b656;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Разработать сервис приёма ставок из АБС&lt;div&gt;5. Подготовить документацию форматов API и файла&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="680" x="290" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="rate-q2" parent="1" style="shape=rect;fillColor=#fff8e6;strokeColor=#d6b656;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="2. Реализовать API для внутренней системы кол-центра&lt;div&gt;3. Реализовать генерацию файла ставок для партнёра&lt;/div&gt;&lt;div&gt;4. Добавить журнал публикаций, повторные отправки и дедупликацию&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="680" x="970" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-cc" parent="1" style="shape=rect;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Система кол-центра банка" vertex="1">
+          <mxGeometry height="155" width="250" x="40" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cc-q1" parent="1" style="shape=rect;fillColor=#eef7e9;strokeColor=#82b366;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="3. Обновить скрипты консультаций по депозитам" vertex="1">
+          <mxGeometry height="155" width="680" x="290" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cc-q2" parent="1" style="shape=rect;fillColor=#eef7e9;strokeColor=#82b366;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Доработать загрузку ставок через API или синхронизацию&lt;div&gt;2. Добавить отображение ставок в рабочее место оператора&lt;/div&gt;&lt;div&gt;4. Добавить обработку недоступности сервиса ставок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="680" x="970" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-file" parent="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Файловый шлюз / SFTP" vertex="1">
+          <mxGeometry height="155" width="250" x="40" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="file-q1" parent="1" style="shape=rect;fillColor=#fff2e6;strokeColor=#d79b00;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Развернуть защищённый файловый обмен с партнёрским кол-центром" vertex="1">
+          <mxGeometry height="155" width="680" x="290" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="file-q2" parent="1" style="shape=rect;fillColor=#fff2e6;strokeColor=#d79b00;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="2. Настроить расписание публикации и хранение последних версий&lt;div&gt;3. Добавить контроль целостности файла&lt;/div&gt;&lt;div&gt;4. Настроить мониторинг ошибок доставки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="680" x="970" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-partner" parent="1" style="shape=rect;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Система партнёрского кол-центра" vertex="1">
+          <mxGeometry height="155" width="250" x="40" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-q1" parent="1" style="shape=rect;fillColor=#f4eff7;strokeColor=#9673a6;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="4. Описать процедуру действий при устаревшем файле" vertex="1">
+          <mxGeometry height="155" width="680" x="290" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-q2" parent="1" style="shape=rect;fillColor=#f4eff7;strokeColor=#9673a6;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Реализовать импорт файла ставок&lt;div&gt;2. Добавить ставки в скрипты операторов&lt;/div&gt;&lt;div&gt;3. Показывать дату и версию справочника ставок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="680" x="970" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-ops" parent="1" style="shape=rect;fillColor=#eeeeee;strokeColor=#666666;fontSize=16;fontStyle=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Инфраструктура и поддержка" vertex="1">
+          <mxGeometry height="135" width="250" x="40" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ops-q1" parent="1" style="shape=rect;fillColor=#f7f7f7;strokeColor=#666666;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="2. Описать SLA обновления ставок&lt;div&gt;3. Подготовить регламент отката на предыдущую версию ставок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="680" x="290" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ops-q2" parent="1" style="shape=rect;fillColor=#f7f7f7;strokeColor=#666666;fontSize=14;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;rounded=0;" value="1. Настроить мониторинг сервиса публикации, API и файлового обмена&lt;div&gt;4. Провести обучение операторов банка и партнёра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="680" x="970" y="975" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
