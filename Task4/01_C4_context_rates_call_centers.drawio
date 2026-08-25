@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Codex">
+  <diagram id="c4-context-rates-call-centers" name="C4 Context Rates Call Centers">
+    <mxGraphModel dx="1504" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=24;fontStyle=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" value="C4 Context: предоставление депозитных ставок кол-центрам" vertex="1">
+          <mxGeometry height="40" width="1000" x="60" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Клиент&#xa;Звонит уточнить условия депозита" vertex="1">
+          <mxGeometry height="90" width="220" x="75" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="operatorBank" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Оператор кол-центра банка&#xa;Консультирует по ставкам" vertex="1">
+          <mxGeometry height="90" width="250" x="60" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="operatorPartner" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Оператор партнёрского кол-центра&#xa;Работает по скриптам банка" vertex="1">
+          <mxGeometry height="90" width="270" x="60" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="backoffice" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Сотрудник депозитного бэк-офиса&#xa;Ведёт ставки" vertex="1">
+          <mxGeometry height="90" width="270" x="60" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="abs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" value="АБС&#xa;Источник истины по ставкам&#xa;Oracle, PL/SQL, Delphi-клиент" vertex="1">
+          <mxGeometry height="120" width="300" x="625" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="rateService" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1;" value="Сервис публикации ставок&#xa;Версионированная витрина ставок&#xa;Java Spring Boot, PostgreSQL" vertex="1">
+          <mxGeometry height="130" width="330" x="610" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="bankCallCenter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" value="Система кол-центра банка&#xa;Рабочее место оператора&#xa;React.js, Java Spring Boot, PostgreSQL" vertex="1">
+          <mxGeometry height="120" width="300" x="530" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="fileGateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1;" value="Файловый шлюз&#xa;SFTP / защищённый файловый обмен&#xa;Файлы ставок для партнёра" vertex="1">
+          <mxGeometry height="120" width="300" x="1090" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="partnerSystem" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1;" value="Система партнёрского кол-центра&#xa;Внешняя система&#xa;Импорт файлов ставок" vertex="1">
+          <mxGeometry height="120" width="300" x="1090" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoring" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#666666;fontSize=14;fontStyle=1;" value="Мониторинг и поддержка&#xa;Ошибки публикации, SLA, версии" vertex="1">
+          <mxGeometry height="95" width="300" x="1090" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="backoffice" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="abs" value="Заводит и утверждает ставки">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="abs" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="rateService" value="Публикует актуальные ставки">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="rateService" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="bankCallCenter" value="API / синхронизация ставок">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="operatorBank" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="bankCallCenter" value="Показывает ставки оператору">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="client" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="operatorBank" value="Консультация по телефону">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="rateService" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="fileGateway" value="Формирует файл ставок">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="fileGateway" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="partnerSystem" value="Забирает файл ставок">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="operatorPartner" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="partnerSystem" value="Показывает импортированные ставки">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="rateService" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="monitoring" value="Ошибки, версии, SLA">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="fileGateway" style="endArrow=block;html=1;rounded=0;fontSize=12;" target="monitoring" value="Ошибки доставки файла">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
